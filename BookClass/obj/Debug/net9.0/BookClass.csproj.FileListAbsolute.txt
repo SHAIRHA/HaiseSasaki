@@ -1,0 +1,14 @@
+C:\Users\admin\source\repos\BookClass\BookClass\bin\Debug\net9.0\BookClass.exe
+C:\Users\admin\source\repos\BookClass\BookClass\bin\Debug\net9.0\BookClass.deps.json
+C:\Users\admin\source\repos\BookClass\BookClass\bin\Debug\net9.0\BookClass.runtimeconfig.json
+C:\Users\admin\source\repos\BookClass\BookClass\bin\Debug\net9.0\BookClass.dll
+C:\Users\admin\source\repos\BookClass\BookClass\bin\Debug\net9.0\BookClass.pdb
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.AssemblyInfo.cs
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.dll
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\refint\BookClass.dll
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.pdb
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\BookClass.genruntimeconfig.cache
+C:\Users\admin\source\repos\BookClass\BookClass\obj\Debug\net9.0\ref\BookClass.dll
